@@ -2,7 +2,25 @@
 	"versao": 1,
 	"arquivos": {
 		"telas.devproto": {
-			"digitado": 13894538,
+			"digitado": 56538572,
+			"recebidoAssinado": 0,
+			"quarentena": 0,
+			"liberadoProfessor": 0
+		},
+		"index.html": {
+			"digitado": 4778,
+			"recebidoAssinado": 0,
+			"quarentena": 0,
+			"liberadoProfessor": 0
+		},
+		"assets/estilo.css": {
+			"digitado": 2757,
+			"recebidoAssinado": 0,
+			"quarentena": 0,
+			"liberadoProfessor": 0
+		},
+		"assets/js/script.js": {
+			"digitado": 312,
 			"recebidoAssinado": 0,
 			"quarentena": 0,
 			"liberadoProfessor": 0
